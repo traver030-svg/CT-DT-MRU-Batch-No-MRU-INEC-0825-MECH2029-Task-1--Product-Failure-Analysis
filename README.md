@@ -1,1 +1,8 @@
-# CT-DT-MRU-Batch-No-MRU-INEC-0825-MECH2029-Task-1--Product-Failure-Analysis
+# Task 1 – Product Failure Analysis
+
+**Name:** Traver Dera
+**Roll No:** 2K25MEUN01171
+**Course:** B.Tech Mechanical Engineering
+**University:** Manav Rachna University
+
+
